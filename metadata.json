@@ -1,0 +1,6 @@
+{
+  "name": "A New Year Transmission for Gourav Mandi",
+  "description": "A bespoke interactive 4-stage cosmic New Year web experience dedicated to Gourav Mandi, featuring meteor physics, a black hole twist, atmospheric cloud descent, and an Aurora Borealis finale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
